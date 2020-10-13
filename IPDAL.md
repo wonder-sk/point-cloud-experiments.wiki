@@ -1,4 +1,4 @@
-# Indexed Point Cloud Data Abstraction Library
+# Indexed Point Cloud Data
 
 ## Features
 
@@ -7,8 +7,9 @@
  
 ### Convertor non-indexed -> indexed
 
+
 ### Reading indexed and access to octree
- 
+
 ## Deps
 
 * PDAL
