@@ -21,3 +21,4 @@ library or part of QGIS. if part of QGIS, how much separated?
 
 * PDAL
 * Qt 
+* Entwine (as app or lib?)
