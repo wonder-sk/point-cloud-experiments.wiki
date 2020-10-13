@@ -1,5 +1,7 @@
 # Indexed Point Cloud Data
 
+library or part of QGIS. if part of QGIS, how much separated?
+
 ## Features
 
 1.  Read non-indexed dataset via PDAL and write and indexed dataset (initially only when number of points is less than X) 
@@ -10,8 +12,11 @@
 
 ### Reading indexed and access to octree
 
+- LasZIP reader (via PDAL?, via laszip direclty?)
+- EPT reader (via entwine --> needs API and refactoring?, new implementation)
+- OctTree browser 
+
 ## Deps
 
 * PDAL
 * Qt 
-
