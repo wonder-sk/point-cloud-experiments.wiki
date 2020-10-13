@@ -2,11 +2,11 @@
 
 ## Features
 
- A) Read non-indexed dataset via PDAL and write and indexed dataset (initially only when number of points is less than X) 
- B) Read indexed dataset (initially EPT) and allow access to the octree structure
+1.  Read non-indexed dataset via PDAL and write and indexed dataset (initially only when number of points is less than X) 
+2.  Read indexed dataset (initially EPT) and allow access to the octree structure
  
-## A) Convertor non-indexed -> indexed
+## Convertor non-indexed -> indexed
 
-## B) Reading indexed and access to octree
+## Reading indexed and access to octree
  
 
