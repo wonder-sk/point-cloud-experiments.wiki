@@ -9,6 +9,7 @@ library or part of QGIS. if part of QGIS, how much separated?
  
 ### Convertor non-indexed -> indexed
 
+- entwine -> exectable(s) to convert the files (or entwine library -> not present)
 
 ### Reading indexed and access to octree
 
