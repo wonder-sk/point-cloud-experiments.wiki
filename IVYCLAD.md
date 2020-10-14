@@ -1,7 +1,6 @@
 # Indexed Point Cloud Data
 
-* New library in the new repository. 
-* MIT licensed. 
+* New library in the new repository (or part of QGIS?)
 * Shipped as part of QGIS in the external folder
 * C++ interface 
 
