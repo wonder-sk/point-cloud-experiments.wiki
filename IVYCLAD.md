@@ -17,7 +17,7 @@
     * Supports progress feedback
     * Supports cancellation
 
-* Task
+* Integrate to indexed point cloud library
 
 ### Reading indexed and access to octree
 
