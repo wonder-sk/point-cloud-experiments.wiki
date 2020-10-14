@@ -1,6 +1,9 @@
 # Indexed Point Cloud Data
 
-library or part of QGIS. if part of QGIS, how much separated?
+* New library in the new repository. 
+* MIT licensed. 
+* Shipped as part of QGIS in the external folder
+* C++ interface 
 
 ## Features
 
@@ -9,17 +12,25 @@ library or part of QGIS. if part of QGIS, how much separated?
  
 ### Convertor non-indexed -> indexed
 
-- entwine -> exectable(s) to convert the files (or entwine library -> not present)
+* Create shared library for building EPT
+    * Initially we only need functionality from "build" command
+    * Supports progress feedback
+    * Supports cancellation
+
+* Task
 
 ### Reading indexed and access to octree
 
-- LasZIP reader (via PDAL?, via laszip direclty?)
-- EPT reader (via entwine --> needs API and refactoring?, new implementation)
-- OctTree browser 
+* Support formats
+   * EPT   
+
+* Support encodings
+   * laszip (via laszip or las-perf?)
+   * draco ?
+   * other ?
+   * PDAL (generic)
 
 ## API
-
-
 
 ## Deps
 
